@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime / cache / user data
+data/
+.preview_cache/
+*.log
+*.tmp
+
+# Secrets & local configs
+.env
+.env.*
+api_config.json
+settings.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini

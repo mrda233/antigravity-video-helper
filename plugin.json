@@ -1,0 +1,7 @@
+{
+  "name": "antigravity-video-helper",
+  "displayName": "视频助手",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "description": "Local bilingual drama/radio subtitle & video studio (antigravity-video-helper) for Antigravity: multi-track project management, bilingual transcript parsing, anchor/interpolated alignment, multi-speaker ASS generation, and ffmpeg 1080p muxing."
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "vid": {
+      "command": "cmd",
+      "args": [
+        "/d",
+        "/c",
+        "${PLUGIN_ROOT}\\scripts\\run_python.cmd",
+        "-u",
+        "${PLUGIN_ROOT}\\scripts\\mcp_server.py",
+        "--plugin-root",
+        "${PLUGIN_ROOT}",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
